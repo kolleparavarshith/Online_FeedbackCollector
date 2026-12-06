@@ -2,6 +2,9 @@
 
 FeedbackAI is a full-stack, AI-powered feedback collection, complaint management, and experience analytics platform evolved from **Online Feedback Collector**. Designed primarily as a **Smart College Feedback Management System** (and configurable for hospitals, restaurants, and enterprise businesses), it turns student and user voices into structured AI insights and trackable department resolutions.
 
+> **Live Deployment (Render):** [https://feedbackai-platform-sisg.onrender.com](https://feedbackai-platform-sisg.onrender.com)  
+> **Health Check:** [`/api/health`](https://feedbackai-platform-sisg.onrender.com/api/health)
+
 ---
 
 ## 1. Problem Statement
